@@ -6,6 +6,22 @@
 - Learned: int(input()), range(start, stop), for-each loops, functions + return, dictionaries
 - Next: CS50P Lecture 0 + Problem Set 0, first GitHub repo
 
-Dec 3: about 2h. L0 quiz 4/5. PSet 0 done 5/5 (check50 + submitted, no AI). Learned .replace(), string immutability, type errors, ^ vs **. First GitHub repo live (learning-python). Weak: testing before saying "correct", reading errors and docs. Strong: built own loop logic, good why-questions.
+## Dec 3: 
+- about 2h. L0 quiz 4/5. PSet 0 done 5/5 (check50 + submitted, no AI). 
+- Learned .replace(), string immutability, type errors, ^ vs **. First GitHub repo live (learning-python). 
+- Weak: testing before saying "correct", reading errors and docs. Strong: built own loop logic, good why-questions.
 
-Dec 4: about 2.5h. L1 (Conditionals) watched, quiz about 2.5/3 (fixed: or = at least one is true; if/elif = correctness, not just speed). PSet 1 done 5/5 (check50 + submitted). Learned .strip(), .startswith()/.endswith() from the docs, most specific condition first, spec beats assumptions (image/jpeg), float vs formatting (:.1f), DRY (single print after if/elif), modularity / single responsibility. Weak: skipped naming review twice (sum shadows a built-in, inttime is a float), "idk" before trying. Strong: said "correct" only after check50, valid pushback on x y z, worked out the p.m. rule after saying "idk".
+## Dec 4: 
+- about 2.5h. L1 (Conditionals) watched, quiz about 2.5/3 (fixed: or = at least one is true; if/elif = correctness, not just speed). 
+- PSet 1 done 5/5 (check50 + submitted). 
+- Learned .strip(), .startswith()/.endswith() from the docs, most specific condition first, spec beats assumptions (image/jpeg), float vs formatting (:.1f), DRY (single print after if/elif), modularity / single responsibility. 
+- Weak: skipped naming review twice (sum shadows a built-in, inttime is a float), "idk" before trying. 
+- Strong: said "correct" only after check50, valid pushback on x y z, worked out the p.m. rule after saying "idk".
+
+## Dec 5 (Sat) – Stage 1, Week 1
+- Meal time: a.m./p.m. + 12 o'clock edge cases, fixed list.split crash by reading the error
+- CS50P Lecture 2 (loops) – quiz 3/3
+- PSet 2: camelCase passed check50; refactored to isupper() + 2 branches
+- Learned: decide expected output BEFORE running; names must match the type (inttime -> hours)
+- Weak spot: skipping style feedback
+- Next: rest of PSet 2 (1h cap Sun, finish Mon)
