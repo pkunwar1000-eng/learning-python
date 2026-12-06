@@ -25,3 +25,12 @@
 - Learned: decide expected output BEFORE running; names must match the type (inttime -> hours)
 - Weak spot: skipping style feedback
 - Next: rest of PSet 2 (1h cap Sun, finish Mon)
+
+## Dec 6 (Sun)
+
+- Rest day, but practiced Problem Set 2 for 1.5 hrs
+- Solved Coke Machine, Just setting up my twttr, and Vanity Plates (hardest: checking that numbers only come at the end and the first one isn't 0)
+- Learned `.isdigit()`, `.isalpha()`, `.isalnum()`, and that `in` on strings checks for substrings
+- Learned guard clauses (return early, one rule per `if`) and DRY (don't repeat the same line in two branches)
+- Python syntax fixes: `not` instead of `!`, `+= 1` instead of `++`, no `== True`
+- Next: finish the rest of Set 2, and write solutions flat from the start instead of patching with flags
