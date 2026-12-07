@@ -34,3 +34,12 @@
 - Learned guard clauses (return early, one rule per `if`) and DRY (don't repeat the same line in two branches)
 - Python syntax fixes: `not` instead of `!`, `+= 1` instead of `++`, no `== True`
 - Next: finish the rest of Set 2, and write solutions flat from the start instead of patching with flags
+
+## Dec 7 (Mon)
+
+- Studied 1.5–2 hrs (shorter, tired)
+- Solved Nutrition Facts using a dictionary instead of 20 `match` cases, keeping data separate from logic
+- Learned dict basics: key → value lookup, `in` checks keys, a missing key raises `KeyError`
+- Watched Lecture 3: exceptions and `try`/`except`
+- Learned `try`/`except` handles errors that would crash the program (like `ValueError`), while `if` still checks whether a valid value makes sense
+- Next: Problem Set 3, combining `while True`, `try`/`except` and `if` for input validation
