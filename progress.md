@@ -43,3 +43,15 @@
 - Watched Lecture 3: exceptions and `try`/`except`
 - Learned `try`/`except` handles errors that would crash the program (like `ValueError`), while `if` still checks whether a valid value makes sense
 - Next: Problem Set 3, combining `while True`, `try`/`except` and `if` for input validation
+
+## Dec 8 (Tue)
+
+- Studied 2–2.5 hrs on Problem Set 3 (hard, took several tries per problem)
+- Solved Fuel Gauge, Felipe's Taqueria, Grocery List and Outdated
+- Exceptions: a `try` only catches errors from lines inside it; named `except` over bare `except` (bare catches Ctrl+C too); catching several types with `except (A, B)`
+- Found exception names by reading tracebacks: `ValueError`, `ZeroDivisionError`, `KeyError`, `EOFError`
+- Loops: `continue` to reprompt, `break` to leave, every path must end in one of them
+- Dicts: building one to count items (`d[key] = 1` adds a key), `sorted(d)` returns sorted keys
+- New: `list.index()`, f-string formatting `:.2f` and `:02`
+- Boundary testing (`<=` vs `<` at 1% / 99%)
+- Next: Problem Set 4, aiming for fewer rewrites by planning structure before coding
