@@ -55,3 +55,14 @@
 - New: `list.index()`, f-string formatting `:.2f` and `:02`
 - Boundary testing (`<=` vs `<` at 1% / 99%)
 - Next: Problem Set 4, aiming for fewer rewrites by planning structure before coding
+
+## Dec 9 (Wed)
+
+- Studied 1.5–2 hrs, watched Lecture 4 (Libraries, ~1h20m)
+- Libraries: import reusable code and call its functions instead of writing from scratch or copy-pasting
+- Module = one `.py` file (e.g. `random`), package = folder of modules installed with `pip` (e.g. `requests`), library = everyday word for either
+- `sys.argv`: list of command-line arguments, all strings; `argv[0]` is the script name, `argv[1]` is the first argument
+- APIs: rules for one program to request data from another; with `requests`, Python talks to the server directly and usually gets JSON back
+- Set up Black Formatter in VS Code with format on save, to keep code in standard Python style automatically
+- Learned `IndexError` (list position doesn't exist) vs `KeyError` (dict key doesn't exist)
+- Next: Problem Set 4
