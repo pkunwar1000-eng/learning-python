@@ -66,3 +66,19 @@
 - Set up Black Formatter in VS Code with format on save, to keep code in standard Python style automatically
 - Learned `IndexError` (list position doesn't exist) vs `KeyError` (dict key doesn't exist)
 - Next: Problem Set 4
+
+## Dec 10 (Thu)
+
+- ~1 hr, disrupted day. Problem Set 4: Emojize and Figlet done
+- Learned named parameters (`language="alias"`), `random.choice()`, and that `len(sys.argv)` includes the script name
+- Weak spot: skipped the spec's hints instead of reading them
+
+## Dec 11 (Fri)
+
+- ~3 hrs. Finished Problem Set 4: Adieu, Game, Professor, Bitcoin (6/6)
+- Adieu: `inflect.engine()` first, then `p.join()` takes the whole list with no loop needed
+- Game: check50 was green but a bad guess restarted the game; fixed with two separate loops, each with its own `try`. Lesson: run the manual tests too
+- Professor was the hardest: `raise ValueError`, why functions should check their own input, and `for...else`
+- Bitcoin was my first real API: JSON `[ ]` = list so loop it, `{ }` = dict so use the key directly; catch `KeyError` as well as `RequestException`
+- Weak spot: small syntax mistakes (colons, quotes, brackets)
+- Next: restructure Game with `main()`, then Problem Set 5 (unit tests)
