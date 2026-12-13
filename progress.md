@@ -82,3 +82,12 @@
 - Bitcoin was my first real API: JSON `[ ]` = list so loop it, `{ }` = dict so use the key directly; catch `KeyError` as well as `RequestException`
 - Weak spot: small syntax mistakes (colons, quotes, brackets)
 - Next: restructure Game with `main()`, then Problem Set 5 (unit tests)
+
+## Dec 13 (Sun)
+
+- Watched Lecture 5 (Unit Tests) and did the quiz
+- `assert` checks that something is true and stops the program with an `AssertionError` if it isn't
+- `pytest` runs test functions automatically and shows readable failures (which assert failed and the actual values), with no manual `try`/`except` needed
+- Testing mindset: write tests that check functions before problems show up, instead of only fixing errors after they appear in the terminal
+- Refactored Professor: kept `try` to only the risky line and moved the answer check into `try / except / else`
+- Next: Problem Set 5 (writing tests for my own earlier programs)
