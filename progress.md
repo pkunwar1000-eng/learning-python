@@ -91,3 +91,13 @@
 - Testing mindset: write tests that check functions before problems show up, instead of only fixing errors after they appear in the terminal
 - Refactored Professor: kept `try` to only the risky line and moved the answer check into `try / except / else`
 - Next: Problem Set 5 (writing tests for my own earlier programs)
+
+## Dec 14 (Mon)
+
+- ~2 hrs. Finished Problem Set 5: twttr, bank, plates, fuel (all tests)
+- `assert` / `assert not` for functions that return booleans; `pytest.raises(ErrorType)` to check that errors are raised
+- Raise errors in the function that detects the problem, catch them in `main` to reprompt; a function should only catch what it can actually fix
+- Good test examples break exactly one rule; a test can be correct but useless if it still passes on broken code
+- Break-testing: bug the code on purpose and check that a test fails
+- `.lower()` returns a new string, so it must be saved (`greeting = greeting.lower()`)
+- Next: Problem Set 6 (file I/O)
