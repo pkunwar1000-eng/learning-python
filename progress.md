@@ -101,3 +101,13 @@
 - Break-testing: bug the code on purpose and check that a test fails
 - `.lower()` returns a new string, so it must be saved (`greeting = greeting.lower()`)
 - Next: Problem Set 6 (file I/O)
+
+## Dec 15 (Tue)
+
+- ~2 hrs, watched Lecture 6 (File I/O)
+- Files let a program store data permanently, so it isn't lost and doesn't start from zero every run
+- `open()` with `with` (closes the file automatically); reading line by line with `.rstrip()` and `.split(",")`
+- Built a list of dicts from a file: one new dict per line, appended to the list
+- `csv.reader` (rows as lists, access by position) vs `csv.DictReader` (rows as dicts, access by column name); `csv.writer` / `DictWriter` for writing
+- Still a bit confusing: reader vs DictReader, which practice should fix
+- Next: Problem Set 6
