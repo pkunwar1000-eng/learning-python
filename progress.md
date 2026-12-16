@@ -111,3 +111,13 @@
 - `csv.reader` (rows as lists, access by position) vs `csv.DictReader` (rows as dicts, access by column name); `csv.writer` / `DictWriter` for writing
 - Still a bit confusing: reader vs DictReader, which practice should fix
 - Next: Problem Set 6
+
+## Dec 16 (Wed)
+
+- ~1.5–2 hrs. Problem Set 6: Lines of Code and Pizza Py done (2 of 4)
+- Lines: check the file extension with `.endswith(".py")` (not just the last letter); flipping a condition flips `or` to `and` (De Morgan's law)
+- Pizza: `csv.reader` gives rows as lists, `csv.DictReader` as dicts using the header as keys
+- A reader hands out rows one at a time, so read everything inside the `with` block (via a loop or `list(...)`) before the file closes
+- `tabulate`: list of lists with `headers="firstrow"`, list of dicts with `headers="keys"`; no need to know how it draws the grid, just call it (the point of libraries)
+- Confusing at first: csv.reader and tabulate; better after practice
+- Next: finish Problem Set 6 (scourgify, shirt)
