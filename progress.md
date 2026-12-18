@@ -121,3 +121,18 @@
 - `tabulate`: list of lists with `headers="firstrow"`, list of dicts with `headers="keys"`; no need to know how it draws the grid, just call it (the point of libraries)
 - Confusing at first: csv.reader and tabulate; better after practice
 - Next: finish Problem Set 6 (scourgify, shirt)
+
+## Dec 17 (Thu)
+
+- Finished Problem Set 6: Scourgify and Shirt (4/4)
+- Scourgify: `csv.DictReader` to read, `csv.DictWriter` with `writeheader()` / `writerow()` to write; split on `", "` and watch the order (last name comes first)
+- Shirt: `os.path.splitext` for file extensions; Pillow `Image.open`, `ImageOps.fit` (resize and crop to the shirt's size), `paste(shirt, shirt)` (the second shirt is the mask), `save`
+- Weak spot: error messages copied from earlier problems instead of matching the spec
+
+## Dec 18 (Fri)
+
+- ~2.5 hrs, finished Lecture 7 (Regular Expressions)
+- Regex describes the pattern you expect instead of the exact text, so a program can validate, extract or clean up input it can't predict
+- `^` = match must start at the beginning, `$` = must end at the end, `+` = 1 or more, `*` = 0 or more, `?` = 0 or 1, `\d` = any digit, `{3}` = exactly 3, `\.` = a literal dot
+- Use raw strings (`r"..."`) for regex patterns
+- Next: Problem Set 7
