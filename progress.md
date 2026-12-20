@@ -136,3 +136,15 @@
 - `^` = match must start at the beginning, `$` = must end at the end, `+` = 1 or more, `*` = 0 or more, `?` = 0 or 1, `\d` = any digit, `{3}` = exactly 3, `\.` = a literal dot
 - Use raw strings (`r"..."`) for regex patterns
 - Next: Problem Set 7
+
+## Dec 20 (Sun)
+
+- ~1.5 hrs, Problem Set 7: NUMB3RS and Watch on YouTube (2 done)
+- NUMB3RS: regex for the shape (four groups of digits), Python for the values (0–255, no leading zeros). Regex is for shape, Python is for meaning
+- Capturing groups `( )` with `.groups()` / `.group(1)`; `(?:...)` groups without capturing
+- `re.search` finds the pattern anywhere, so no need to describe the text around it
+- `$` also matches before a final newline; `re.fullmatch` checks the whole string, so I switched to it
+- Watch: `s?` and `(?:www\.)?` for optional parts, `[^>]*` to skip attributes inside the tag, `[\w-]+` to capture the video ID
+- Single quotes around a pattern that contains `"`
+- Noted : `\d` also matches non-English digits; `[0-9]` is stricter
+- Next: finish Problem Set 7 (um, working, response)
