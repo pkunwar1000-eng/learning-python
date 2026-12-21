@@ -148,3 +148,13 @@
 - Single quotes around a pattern that contains `"`
 - Noted : `\d` also matches non-English digits; `[0-9]` is stricter
 - Next: finish Problem Set 7 (um, working, response)
+
+## Dec 21 (Mon)
+
+- ~1.5–2 hrs. Problem Set 7: Working 9 to 5 and Regular, um, Regular Expressions done (4 of 5)
+- Working: regex for the shape, a helper `to_24` to convert one time (DRY); 12 AM → 00, 12 PM → 12
+- Optional regex groups return `None` when not matched
+- `re.findall` returns every match as a list, so `len()` counts them; `fullmatch` can't count repetitions
+- `\b` = word boundary: `um` counts, `yummy` / `album` don't
+- `re.VERBOSE` to split a long pattern into commented lines; `[0-9]` instead of `\d` for ASCII digits only
+- Next: Response Validation (last problem of Problem Set 7), then Lecture 8
