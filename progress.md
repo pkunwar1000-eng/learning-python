@@ -158,3 +158,20 @@
 - `\b` = word boundary: `um` counts, `yummy` / `album` don't
 - `re.VERBOSE` to split a long pattern into commented lines; `[0-9]` instead of `\d` for ASCII digits only
 - Next: Response Validation (last problem of Problem Set 7), then Lecture 8
+
+## Dec 22 (Tue)
+
+- Finished Problem Set 7 with Response Validation (5/5), using the `validators` library instead of regex (the spec banned `re`)
+- `validators.email` returns `True` or a falsy `ValidationError` object; it returns, it doesn't raise
+- Truthy vs falsy: `if` works with any value, not just `True`/`False`
+
+## Dec 24 (Thu)
+
+- ~3 hrs, watched all of Lecture 8 (Object-Oriented Programming) in one day instead of splitting it over two
+- Class = blueprint, object = one specific thing built from it, with its own data
+- `__init__` sets up an object's data; `self` is the object the method was called on
+- `__str__` returns a readable string; Python calls it on `print()`, `str()` and f-strings
+- `@property` + setter validates every assignment; store the value in `self._name` to avoid infinite recursion
+- `@classmethod` receives `cls`, works on the class itself (shared data, alternative constructors)
+- Inheritance: a subclass reuses the parent; `super().__init__(...)` runs the parent's setup first
+- Next: Problem Set 8 (seasons, jar, shirtificate), writing 3 expected outputs as comments before coding
