@@ -175,3 +175,22 @@
 - `@classmethod` receives `cls`, works on the class itself (shared data, alternative constructors)
 - Inheritance: a subclass reuses the parent; `super().__init__(...)` runs the parent's setup first
 - Next: Problem Set 8 (seasons, jar, shirtificate), writing 3 expected outputs as comments before coding
+
+## Dec 27 (Sun)
+
+- Finished Problem Set 8 with Shirtificate (3/3)
+- fpdf2: `FPDF(orientation="P", format="A4")`, `add_page`, `set_font`, `cell`, `image`, `set_text_color`, `set_y`, `output`
+- Centering: `x = (page width - object width) / 2`
+- Drawing order matters: things drawn later sit on top
+- Replaced magic numbers with named constants, calculated from each other where related (`IMAGE_Y = TOP_MARGIN + TITLE_HEIGHT`)
+- Long names overflow off the page; the spec doesn't require handling it, so I left it
+- A subclass like `Shirtificate(FPDF)` can override `header()`, which `add_page()` calls automatically
+
+## Dec 28 (Mon)
+
+- ~3 hrs, finished Lecture 9 (Et Cetera), the last lecture
+- `set` (no duplicates), `global`, type hints and `mypy`, docstrings
+- Unpacking with `*` and `**`; `*args` and `**kwargs` for any number of arguments
+- `map`, `filter`, `enumerate`; list and dict comprehensions
+- Generators with `yield`: values one at a time instead of building the whole list
+- Next: CS50P final project
