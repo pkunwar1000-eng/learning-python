@@ -194,3 +194,23 @@
 - `map`, `filter`, `enumerate`; list and dict comprehensions
 - Generators with `yield`: values one at a time instead of building the whole list
 - Next: CS50P final project
+
+## Dec 29 (Tue)
+
+- Lecture 9 quiz: list comprehension with a filter (`[n * n for n in numbers if n % 2 == 0]`)
+- `*args` is a tuple of positional arguments, `**kwargs` a dict of named ones
+- Generators: `yield` pauses and resumes; values made one at a time; can only be looped over once, no `len()` or indexing
+
+## Dec 30 (Wed)
+
+- Recursion: traced `factorial(3)`; a base case of `n == 1` never stops for `factorial(0)` and hits `RecursionError` after ~1000 calls
+- `factorial(2.5)` silently returns a wrong answer, so validate with `isinstance`; `bool` is a subclass of `int`, so `True` passes that check
+- Brainstormed final project ideas: study log tool, bank statement analyser, staff compliance tracker
+
+## Jan 1 (Fri)
+
+- Final project chosen: bank statement spending analyser, with demo data for privacy
+- Found the tricky parts in the CSV (date format, lowercase names, commas in quotes, income rows)
+- Made a 5-step plan and wrote expected cases for `parse_amount` and `categorise` before coding
+- Learned `Decimal` for exact money, and `\b` with `re.escape` for keyword matching
+- Next: step 1, reading the CSV
